@@ -1,0 +1,368 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\source\\repos\\final_project\\backend\\fp_backend\\fp_backend\\repositories\\implementations\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\repositories\\implementations\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\source\\repos\\final_project\\backend\\fp_backend\\fp_backend\\dbhelper\\connection\\sqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\dbhelper\\connection\\sqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\source\\repos\\final_project\\backend\\fp_backend\\fp_backend\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\source\\repos\\final_project\\backend\\fp_backend\\fp_backend\\tokengenerator\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\tokengenerator\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\source\\repos\\final_project\\backend\\fp_backend\\fp_backend\\dbhelper\\connection\\isqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\dbhelper\\connection\\isqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\source\\repos\\final_project\\backend\\fp_backend\\fp_backend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\source\\repos\\final_project\\backend\\fp_backend\\fp_backend\\models\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\models\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\source\\repos\\final_project\\backend\\fp_backend\\fp_backend\\infrastructure\\registerar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\infrastructure\\registerar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\source\\repos\\final_project\\backend\\fp_backend\\fp_backend\\repositories\\interfaces\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\repositories\\interfaces\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\source\\repos\\final_project\\backend\\fp_backend\\fp_backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\source\\repos\\final_project\\backend\\fp_backend\\fp_backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\source\\repos\\final_project\\backend\\fp_backend\\fp_backend\\models\\domain\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\models\\domain\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\source\\repos\\final_project\\backend\\fp_backend\\fp_backend\\services\\implementations\\auditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\services\\implementations\\auditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\source\\repos\\final_project\\backend\\fp_backend\\fp_backend\\services\\interfaces\\iauditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\services\\interfaces\\iauditservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\source\\repos\\final_project\\backend\\fp_backend\\fp_backend\\fp_backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\fp_backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\source\\repos\\final_project\\backend\\fp_backend\\fp_backend\\repositories\\implementations\\auditrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\repositories\\implementations\\auditrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\source\\repos\\final_project\\backend\\fp_backend\\fp_backend\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\source\\repos\\final_project\\backend\\fp_backend\\fp_backend\\models\\domain\\audit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\models\\domain\\audit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\source\\repos\\final_project\\backend\\fp_backend\\fp_backend\\repositories\\interfaces\\iauditrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\repositories\\interfaces\\iauditrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|c:\\users\\noman.nawaz\\source\\repos\\final_project\\backend\\fp_backend\\fp_backend\\dbhelper\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{457DF93E-8269-46DB-8A47-2B1AE24B9CF3}|FP_BACKEND\\FP_BACKEND.csproj|solutionrelative:fp_backend\\dbhelper\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ISqlConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\DBhelper\\Connection\\ISqlConnectionFactory.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\DBhelper\\Connection\\ISqlConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\DBhelper\\Connection\\ISqlConnectionFactory.cs",
+              "RelativeToolTip": "FP_BACKEND\\DBhelper\\Connection\\ISqlConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T06:12:42.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\TokenGenerator\\TokenService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\TokenGenerator\\TokenService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\TokenGenerator\\TokenService.cs",
+              "RelativeToolTip": "FP_BACKEND\\TokenGenerator\\TokenService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAWwBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T14:07:04.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\Implementations\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Repositories\\Implementations\\AuthRepository.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\Implementations\\AuthRepository.cs",
+              "RelativeToolTip": "FP_BACKEND\\Repositories\\Implementations\\AuthRepository.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwCMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T05:52:47.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\Implementations\\AuthService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Services\\Implementations\\AuthService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\Implementations\\AuthService.cs",
+              "RelativeToolTip": "FP_BACKEND\\Services\\Implementations\\AuthService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwCUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T05:57:56.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SqlConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\DBhelper\\Connection\\SqlConnectionFactory.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\DBhelper\\Connection\\SqlConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\DBhelper\\Connection\\SqlConnectionFactory.cs",
+              "RelativeToolTip": "FP_BACKEND\\DBhelper\\Connection\\SqlConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T06:13:03.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "FP_BACKEND\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAMwCsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T07:41:31.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Registerar.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Infrastructure\\Registerar.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Infrastructure\\Registerar.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Infrastructure\\Registerar.cs",
+              "RelativeToolTip": "FP_BACKEND\\Infrastructure\\Registerar.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T13:59:13.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\DTOs\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Models\\DTOs\\AuthDtos.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\DTOs\\AuthDtos.cs",
+              "RelativeToolTip": "FP_BACKEND\\Models\\DTOs\\AuthDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T05:54:45.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\appsettings.json",
+              "RelativeDocumentMoniker": "FP_BACKEND\\appsettings.json",
+              "ToolTip": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\appsettings.json",
+              "RelativeToolTip": "FP_BACKEND\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-04T12:46:41.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuditService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\Implementations\\AuditService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Services\\Implementations\\AuditService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\Implementations\\AuditService.cs",
+              "RelativeToolTip": "FP_BACKEND\\Services\\Implementations\\AuditService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvwcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T12:19:37.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IAuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\Interfaces\\IAuthRepository.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Repositories\\Interfaces\\IAuthRepository.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\Interfaces\\IAuthRepository.cs",
+              "RelativeToolTip": "FP_BACKEND\\Repositories\\Interfaces\\IAuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAACSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T05:53:25.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Program.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Program.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Program.cs",
+              "RelativeToolTip": "FP_BACKEND\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T12:46:11.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\Domain\\User.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Models\\Domain\\User.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\Domain\\User.cs",
+              "RelativeToolTip": "FP_BACKEND\\Models\\Domain\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T05:54:19.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IAuditService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\Interfaces\\IAuditService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Services\\Interfaces\\IAuditService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\Interfaces\\IAuditService.cs",
+              "RelativeToolTip": "FP_BACKEND\\Services\\Interfaces\\IAuditService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T12:18:15.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FP_BACKEND.csproj",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\FP_BACKEND.csproj",
+              "RelativeDocumentMoniker": "FP_BACKEND\\FP_BACKEND.csproj",
+              "ToolTip": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\FP_BACKEND.csproj",
+              "RelativeToolTip": "FP_BACKEND\\FP_BACKEND.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-04T13:54:35.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuditRepository.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\Implementations\\AuditRepository.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Repositories\\Implementations\\AuditRepository.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\Implementations\\AuditRepository.cs",
+              "RelativeToolTip": "FP_BACKEND\\Repositories\\Implementations\\AuditRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:52:15.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Services\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "FP_BACKEND\\Services\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T05:56:42.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Audit.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\Domain\\Audit.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Models\\Domain\\Audit.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Models\\Domain\\Audit.cs",
+              "RelativeToolTip": "FP_BACKEND\\Models\\Domain\\Audit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:32:51.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IAuditRepository.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\Interfaces\\IAuditRepository.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\Repositories\\Interfaces\\IAuditRepository.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\Repositories\\Interfaces\\IAuditRepository.cs",
+              "RelativeToolTip": "FP_BACKEND\\Repositories\\Interfaces\\IAuditRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:50:23.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\DBhelper\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "FP_BACKEND\\DBhelper\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\noman.nawaz\\source\\repos\\FINAL_PROJECT\\BACKEND\\FP_BACKEND\\FP_BACKEND\\DBhelper\\DbInitializer.cs",
+              "RelativeToolTip": "FP_BACKEND\\DBhelper\\DbInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAACCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T06:02:54.281Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
